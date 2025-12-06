@@ -1,0 +1,9 @@
+module.exports = {
+  PORT: process.env.PORT || 3000,
+  DB_HOST: 'localhost',
+  DB_USER: 'root',
+  DB_PASSWORD: '',
+  DB_NAME: 'db_node',
+  DB_PORT: 3306,
+  JWT_SECRET: 'gestorgo_secret_key'
+};
